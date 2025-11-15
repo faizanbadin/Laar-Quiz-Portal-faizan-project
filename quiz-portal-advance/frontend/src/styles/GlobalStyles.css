@@ -1,0 +1,36 @@
+
+/* src/styles/GlobalStyles.css */
+
+:root {
+    --color-primary: #4CAF50;   /* Green - Main Action Color */
+    --color-secondary: #2196F3; /* Blue - Accent Color */
+    --color-background: #2c3e50; /* Soft Dark/Midnight Blue */
+    --color-card-bg: #34495e;    /* Slightly Lighter Card Background */
+    --color-text-light: #ecf0f1; /* Soft White Text */
+    --color-text-dark: #2c3e50;  /* Dark text (for light backgrounds) */
+    --font-family: 'Poppins', sans-serif;
+    --border-radius-lg: 10px; /* Thoda kam kiya for simplicity */
+}
+
+/* ... baaki universal reset code wahi rahega ... */
+
+/* Universal Reset for Full Screen */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body, #root {
+    /* Full height aur width har screen par */
+    width: 100%;
+    min-height: 100vh; 
+    font-family: var(--font-family);
+    background-color: var(--color-background); /* Dark mode background */
+    color: var(--color-text-light);
+}
+
+/* Global Transition for smooth interaction */
+button, input, a, div {
+    transition: all 0.3s ease-in-out;
+}
